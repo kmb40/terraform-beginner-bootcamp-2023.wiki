@@ -1,4 +1,4 @@
-&copy; Kyle M. Brown
+&copy; Kyle M. Brown,
 [**TerraForm Beginner Bootcamp 2023 - Home**](https://github.com/kmb40/terraform-beginner-bootcamp-2023/wiki/TerraForm-Beginner-Bootcamp-2023)
 [Week 0](https://github.com/kmb40/terraform-beginner-bootcamp-2023/wiki/Week-0)
 |
