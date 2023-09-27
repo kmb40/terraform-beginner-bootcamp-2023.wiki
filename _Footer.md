@@ -1,6 +1,6 @@
 **TerraForm Beginner Bootcamp 2023**
 [Home](/)
-[Week 0](/Week-0)
+[Week 0](https://github.com/kmb40/terraform-beginner-bootcamp-2023/wiki/Week-0)
 Week 1
 Week 2
 Week 3
